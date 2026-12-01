@@ -638,7 +638,16 @@ document.addEventListener("keydown", ev => {
 $("#home").addEventListener("click", ev => { ev.preventDefault(); setCat("todas"); window.scrollTo({ top: 0 }); });
 
 renderOffers();
-function fromHash() { const h = location.hash.slice(1); setCat(CATS[h] ? h : "todas", true); }
+function fromHash() {
+  const h = location.hash.slice(1);
+  const ebookLink = /^ebook-(\d{3})$/.exec(h);
+  if (ebookLink && EBOOKS.some(e => e.id === ebookLink[1])) {
+    setCat("todas", true);
+    openBook(ebookLink[1]);
+    return;
+  }
+  setCat(CATS[h] ? h : "todas", true);
+}
 window.addEventListener("hashchange", fromHash);
 fromHash();
 </script>
