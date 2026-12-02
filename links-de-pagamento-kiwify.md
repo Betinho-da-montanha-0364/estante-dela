@@ -1,6 +1,10 @@
 # Links de pagamento da Estante Dela
 
-Conferência em 2 de dezembro de 2026. Cada um dos 102 links foi aberto individualmente na Kiwify e exibiu o checkout com opção de pagamento. Os 99 e-books exibiram R$ 29,90 à vista. Nenhuma compra foi realizada. Nos itens 094 a 096, a tabela registra o título exibido no checkout, que difere do título no catálogo público.
+> **Testados e aprovados em 2 de dezembro de 2026.** Os 102 links abriram individualmente na Kiwify e exibiram a opção de pagamento. São 99 e-books a R$ 29,90 à vista, 2 combos e 1 assinatura. A aprovação cobre a abertura do checkout e a exibição da oferta. Nenhuma compra foi realizada.
+
+## Continuidade para o próximo GPT
+
+Use as tabelas deste arquivo como referência dos links já testados. Para localizar um e-book, use o número do catálogo. Os itens 094 a 096 mostram o título da Kiwify, que difere do título no catálogo público. Se algum link ou preço mudar, abra o checkout correspondente e registre a data e o resultado da nova conferência aqui.
 
 ## E-books
 
