@@ -1,0 +1,3 @@
+# Registro de continuidade — 07/12/2026
+
+Repositório de produção do site Estante Dela. Últimos registros: 1535bef (102 checkouts testados/aprovados), 6f7a625 (teste individual), f8e63b1 (links de pagamento). Controle de criação e publicação de Stories centralizado em Claude-GPT-EBOOK/registro/2026-12-07-sincronizacao.md (commit f8588f3). Prioridade: Stories antes de Feed e Pinterest; links específicos de checkout, sem QR nos Stories. O diagnóstico de conexão Meta encontra-se no projeto EBOOK. Não houve alteração de catálogo, checkout, HTML, assets ou deploy nesta sincronização; não inferir vendas dos testes de checkout.
